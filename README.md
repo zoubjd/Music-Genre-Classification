@@ -61,30 +61,8 @@ We used the **GTZAN Genre Collection**, consisting of:
 ---
 
 
-## 🧩 How to Run
 
-1. Clone this repository
-
-   ```bash
-   git clone https://github.com/<your-username>/music-genre-classification.git
-   cd music-genre-classification
-   ```
-
-2. Install dependencies
-
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-3. Run the notebook or script
-
-   ```bash
-   python main.py
-   ```
-
----
-
-## 📦 Requirements
+## 📦 Used Packages
 
 ```
 pandas
